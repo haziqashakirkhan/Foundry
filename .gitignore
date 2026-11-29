@@ -1,8 +1,22 @@
+# Python
 .venv/
-.env
 __pycache__/
 *.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment and runtime data
+.env
+.env.*
+!.env.example
 backend/data/sessions.json
-backend/logs/*.log
-web/node_modules/
-web/.next/
+*.log
+
+# Node.js / Next.js
+node_modules/
+.next/
+out/
+
+# OS
+.DS_Store
